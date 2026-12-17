@@ -66,4 +66,4 @@ Developed as a cybersecurity learning project to explore file integrity monitori
 
 ![Dashboard](image.png)
 
-![Scan Results](image.png)
+![Scan Results](image2.png)
