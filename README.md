@@ -35,7 +35,7 @@ A Python-based File Integrity Monitoring tool that detects unauthorized file cha
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL](https://github.com/Zartab-Abdullah/FILE-INTEGRITY-MONITOR
+git clone https://github.com/Zartab-Abdullah/FILE-INTEGRITY-MONITOR.git
 cd FILE-INTEGRITY-MONITOR
 ```
 
